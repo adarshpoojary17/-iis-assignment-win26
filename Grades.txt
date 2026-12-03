@@ -3,3 +3,9 @@ Assignment 1: 3.1/3.5
 - Contact depth is not a controllable parameter. Its physics should be simulated in the SDT.
 - Battery drain is not a controllable parameter. Its physics should be simulated in the SDT.
 - Uniform sampling is sub-optimal as all the values are taken equally.
+
+Assignment 2: 2/3
+
+- Incomplete or no model of kitchen
+- Fixed base does not support complete model of kitchen
+- Mug as vessel role is too strong at this statge, it should be first a container, source or destination before being a mug later.
